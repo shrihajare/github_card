@@ -1,0 +1,123 @@
+/* General App Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-top: 40px;
+}
+
+/* Search Bar */
+form {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+}
+
+input[type="text"] {
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  outline: none;
+  width: 500px;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+}
+
+button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #0056b3, #0096c7);
+  transform: scale(1.05);
+}
+
+/* Container for multiple users */
+.user-list {
+  display: flex;
+  flex-wrap: wrap;         /* allows multiple rows if screen is small */
+  justify-content: center; /* center align horizontally */
+  gap: 20px;               /* spacing between cards */
+  margin: 20px auto;
+  max-width: 1200px;       /* keeps layout neat on big screens */
+}
+
+/* Card Styles */
+.Profile-details {
+  display: flex;
+  align-items: center;
+  flex-direction: column;  /* avatar on top, text below */
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 250px;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.Profile-details:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.Profile-details img {
+  height: 120px;
+  width: 120px;
+  border-radius: 50%;
+  border: 3px solid #007bff;
+  object-fit: cover;
+}
+
+.Profile-data {
+  margin-top: 15px;
+}
+
+.Profile-data h3 {
+  margin: 6px 0;
+  color: #333;
+}
+
+.Profile-data a {
+  display: inline-block;
+  margin-top: 8px;
+  text-decoration: none;
+  background: #007bff;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.Profile-data a:hover {
+  background: #0056b3;
+}
+
+.Profile-data h4 {
+  margin: 4px 0;
+  color: #666;   /* softer gray to differentiate from username */
+  font-size: 14px;
+}
